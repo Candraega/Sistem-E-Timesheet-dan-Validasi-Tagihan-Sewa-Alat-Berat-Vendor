@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flyer MMD UB 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap');
+        
+        body {
+            background-color: #cbd5e1;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            display: flex;
+            justify-content: center;
+            padding: 20px 0;
+            color: #1e293b;
+        }
+
+        /* Flyer Container - Mimicking the exact image background */
+        .flyer-container {
+            width: 100%;
+            max-width: 800px;
+            background-color: #f4f8fb; /* Sangat soft blue/white */
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Colors matching the image */
+        .text-dark-blue { color: #1e3a8a; }
+        .bg-dark-blue { background-color: #1e3a8a; }
+        .text-theme-orange { color: #f97316; }
+        .bg-theme-orange { background-color: #f97316; }
+
+        /* Custom Output Icon Boxes */
+        .icon-wrapper {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="flyer-container text-gray-800">
+        
+        <!-- TOP RIGHT WAVE DECORATION -->
+        <svg class="absolute top-0 right-0 z-0 w-[250px] md:w-[400px]" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M400 0H120C120 0 200 60 250 140C300 220 310 320 400 400V0Z" fill="#1e3a8a" opacity="0.05"/>
+            <path d="M400 0H200C200 0 260 50 300 120C340 190 350 280 400 350V0Z" fill="#1e3a8a" opacity="0.9"/>
+            <path d="M400 0H260C260 0 310 40 340 100C370 160 380 230 400 280V0Z" fill="#3b82f6" opacity="0.4"/>
+        </svg>
+
+        <!-- CONTENT WRAPPER -->
+        <div class="relative z-10 px-8 py-6 md:px-10 md:py-8 pb-0 md:pb-0">
+            
+            <!-- HEADER LOGOS (4 LOGOS) -->
+            <div class="flex justify-between items-center w-full mb-6 pb-4 border-b-2 border-blue-900/10">
+                <!-- Kiri: 2 Logo -->
+                <div class="flex items-center gap-3 md:gap-4">
+                    <div class="w-12 h-12 md:w-14 md:h-14 bg-white rounded-full border-[3px] border-dark-blue flex items-center justify-center shadow-md overflow-hidden">
+                        <span class="text-[9px] md:text-[10px] font-black text-dark-blue text-center leading-none">LOGO<br>UB</span>
+                    </div>
+                    <div class="w-20 h-10 md:w-24 md:h-12 bg-white rounded-md border-[3px] border-dark-blue flex items-center justify-center shadow-md overflow-hidden">
+                        <span class="text-[9px] md:text-[10px] font-black text-dark-blue text-center leading-none">LOGO<br>DRPM</span>
+                    </div>
+                </div>
+                <!-- Kanan: 2 Logo -->
+                <div class="flex items-center gap-3 md:gap-4">
+                    <div class="w-20 h-10 md:w-24 md:h-12 bg-white rounded-md border-[3px] border-dark-blue flex items-center justify-center shadow-md overflow-hidden">
+                        <span class="text-[9px] md:text-[10px] font-black text-dark-blue text-center leading-none">KAMPUS<br>MERDEKA</span>
+                    </div>
+                    <div class="w-12 h-12 md:w-14 md:h-14 bg-white rounded-full border-[3px] border-dark-blue flex items-center justify-center shadow-md overflow-hidden">
+                        <span class="text-[9px] md:text-[10px] font-black text-dark-blue text-center leading-none">LOGO<br>MMD</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MAIN TITLE & DESCRIPTION -->
+            <div class="mb-5 pt-1">
+                <h1 class="text-3xl md:text-5xl font-black text-dark-blue leading-[1.05] mb-3 tracking-tight">
+                    KKN MMD 2026:<br>
+                    Mahasiswa Berkarya,<br>
+                    Desa Berdaya
+                </h1>
+                
+                <h3 class="text-base md:text-xl font-extrabold text-theme-orange leading-snug mb-2">
+                    Tema: Mahasiswa Berdampak melalui Inovasi<br>IPTEKS menuju Desa Berdaya
+                </h3>
+                
+                <p class="text-[13px] md:text-[14px] font-bold leading-tight mb-2 text-gray-900 max-w-[90%]">
+                    Fokus utama kegiatan adalah desiminasi inovasi teknologi dan pengetahuan untuk memajukan kesejahteraan masyarakat desa. Slogan ini mencerminkan semangat kontribusi nyata mahasiswa.
+                </p>
+
+                <!-- SDG DESA SECTION (4 Item Saja) -->
+                <div class="mt-4 bg-white/60 backdrop-blur-sm p-2.5 rounded-xl border border-white/60 shadow-sm inline-block w-full max-w-[600px]">
+                    <div class="flex items-center gap-2 mb-2 px-1">
+                        <i class="fas fa-leaf text-green-700 text-lg"></i>
+                        <h4 class="font-black text-dark-blue text-[13px]">Fokus Kegiatan (Contoh SDGs Desa):</h4>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+                        <!-- SDG 1 -->
+                        <div class="bg-[#e52b3d] text-white p-2 rounded-lg flex items-center gap-2 shadow-sm border border-red-700/30">
+                            <i class="fas fa-home text-2xl opacity-100"></i>
+                            <span class="text-[9px] font-extrabold leading-[1.1] tracking-wide">1. DESA TANPA<br>KEMISKINAN</span>
+                        </div>
+                        <!-- SDG 3 -->
+                        <div class="bg-[#4ca146] text-white p-2 rounded-lg flex items-center gap-2 shadow-sm border border-green-700/30">
+                            <i class="fas fa-heartbeat text-2xl opacity-100"></i>
+                            <span class="text-[9px] font-extrabold leading-[1.1] tracking-wide">3. DESA SEHAT<br>& SEJAHTERA</span>
+                        </div>
+                        <!-- SDG 4 -->
+                        <div class="bg-[#c5192d] text-white p-2 rounded-lg flex items-center gap-2 shadow-sm border border-red-800/30">
+                            <i class="fas fa-book-reader text-2xl opacity-100"></i>
+                            <span class="text-[9px] font-extrabold leading-[1.1] tracking-wide">4. PENDIDIKAN<br>BERKUALITAS</span>
+                        </div>
+                        <!-- SDG 8 -->
+                        <div class="bg-[#a21942] text-white p-2 rounded-lg flex items-center gap-2 shadow-sm border border-pink-900/30">
+                            <i class="fas fa-chart-line text-2xl opacity-100"></i>
+                            <span class="text-[9px] font-extrabold leading-[1.1] tracking-wide">8. EKONOMI DESA<br>MERATA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TWO COLUMNS: PERSYARATAN & TIMELINE/LOKASI -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8 mb-6">
+                
+                <!-- LEFT COLUMN: Persyaratan -->
+                <div>
+                    <!-- Pill Header -->
+                    <div class="bg-theme-orange text-white font-extrabold text-[13px] md:text-[15px] px-5 py-2 rounded-full inline-block mb-4 shadow-md tracking-wide">
+                        Persyaratan Utama Peserta
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <!-- Item 1 -->
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 flex justify-center mt-0.5 shrink-0">
+                                <i class="fas fa-graduation-cap text-3xl text-dark-blue"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-black text-dark-blue text-[15px] leading-tight mb-0.5">Mahasiswa Aktif<br>Universitas Brawijaya</h4>
+                                <p class="text-[12px] text-gray-800 leading-tight font-semibold">Program ini terbuka bagi mahasiswa aktif dari berbagai fakultas di lingkungan UB.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Item 2 -->
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 flex justify-center mt-0.5 shrink-0">
+                                <div class="relative">
+                                    <i class="fas fa-book text-2xl text-teal-700"></i>
+                                    <i class="fas fa-clock absolute -bottom-1 -right-2 text-lg text-blue-900 bg-white rounded-full"></i>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 class="font-black text-dark-blue text-[15px] leading-tight mb-0.5">Minimal Semester 4<br>& 75 SKS</h4>
+                                <p class="text-[12px] text-gray-800 leading-tight font-semibold">Peserta wajib telah menempuh minimal semester 4 dengan total kredit minimal 75 SKS saat pendaftaran.</p>
+                            </div>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 flex justify-center mt-0.5 shrink-0">
+                                <div class="relative">
+                                    <i class="fas fa-user text-2xl text-blue-500"></i>
+                                    <i class="fas fa-heart absolute -top-1 -right-2 text-sm text-red-600"></i>
+                                    <i class="fas fa-shield-alt absolute -bottom-1 -right-2 text-sm text-green-600 bg-white rounded-full"></i>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 class="font-black text-dark-blue text-[15px] leading-tight mb-0.5">Sehat & Berkomitmen</h4>
+                                <p class="text-[12px] text-gray-800 leading-tight font-semibold">Calon peserta harus sehat jasmani dan rohani, mendapat izin orang tua, serta memiliki jaminan kesehatan.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN: Timeline & Lokasi -->
+                <div>
+                    <!-- Section Title -->
+                    <h3 class="font-black text-dark-blue text-[17px] md:text-[19px] mb-3 tracking-wide border-b-2 border-dark-blue/10 pb-1 inline-block">Timeline Update 2026</h3>
+                    
+                    <div class="space-y-4 mb-5 mt-1">
+                        <!-- Pendaftaran -->
+                        <div class="flex items-start gap-3">
+                            <div class="w-9 flex justify-center mt-0.5 shrink-0 relative">
+                                <i class="far fa-calendar-alt text-3xl text-dark-blue"></i>
+                                <i class="fas fa-check-circle absolute bottom-0 -right-1 text-green-600 bg-white rounded-full text-xs"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-black text-dark-blue text-[15px] leading-tight mb-0.5">Pendaftaran:<br>13 – 27 April 2026</h4>
+                                <p class="text-[12px] text-gray-800 leading-tight font-semibold">Registrasi dilakukan secara daring melalui sistem informasi akademik mahasiswa.</p>
+                            </div>
+                        </div>
+
+                        <!-- Pelaksanaan -->
+                        <div class="flex items-start gap-3">
+                            <div class="w-9 flex justify-center mt-0.5 shrink-0 relative">
+                                <i class="far fa-calendar-alt text-3xl text-dark-blue"></i>
+                                <i class="fas fa-map-marker-alt absolute bottom-0 -right-1 text-theme-orange text-sm drop-shadow-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-black text-dark-blue text-[15px] leading-tight mb-0.5">Pelaksanaan:<br>Senin, 6 Juli – Kamis, 6 Agustus 2026</h4>
+                                <p class="text-[12px] text-gray-800 leading-tight font-semibold">Mahasiswa akan berada di lokasi pengabdian (sekitar 186 jam kegiatan).</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Lokasi Pill Header -->
+                    <div class="bg-theme-orange text-white font-extrabold text-[13px] md:text-[15px] px-5 py-2 rounded-full inline-block mb-3 shadow-md tracking-wide mt-1">
+                        Lokasi Pelaksanaan
+                    </div>
+                    
+                    <div class="flex items-start gap-3 mt-1">
+                        <div class="w-9 flex justify-center mt-0.5 shrink-0">
+                            <i class="fas fa-map-marker-alt text-3xl text-blue-200" style="stroke: #1e3a8a; stroke-width: 25px;"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-black text-dark-blue text-[15px] leading-tight mb-0.5">8 Kabupaten di Jawa Timur</h4>
+                            <p class="text-[12px] text-gray-800 leading-tight font-semibold">Meliputi Malang, Kediri, Blitar, Bojonegoro, Ngawi, Trenggalek, Lamongan, dan Banyuwangi.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- LUARAN (OUTPUT) -->
+            <div class="mt-1 mb-2 px-2">
+                <h3 class="font-black text-dark-blue text-[16px] md:text-[18px] mb-4 text-center tracking-wide border-b-2 border-dark-blue/10 pb-1 mx-auto max-w-max">7 Luaran Utama (Output)</h3>
+                
+                <!-- Top Row (4 Items) -->
+                <div class="grid grid-cols-4 gap-2 mb-4">
+                    <!-- 1 -->
+                    <div class="text-center flex flex-col items-center group">
+                        <div class="w-11 h-11 md:w-12 md:h-12 bg-white rounded-full shadow-sm border border-blue-100 flex items-center justify-center mb-1.5 group-hover:scale-105 transition-transform">
+                            <i class="fas fa-file-signature text-[18px] md:text-[20px] text-blue-500"></i>
+                        </div>
+                        <h4 class="font-black text-dark-blue text-[11px] leading-tight mb-0.5">Laporan<br>Kegiatan</h4>
+                        <span class="text-[8px] font-bold text-blue-700">Individu & Kelompok</span>
+                    </div>
+                    <!-- 2 -->
+                    <div class="text-center flex flex-col items-center group">
+                        <div class="w-11 h-11 md:w-12 md:h-12 bg-white rounded-full shadow-sm border border-blue-100 flex items-center justify-center mb-1.5 group-hover:scale-105 transition-transform">
+                            <i class="fas fa-video text-[18px] md:text-[20px] text-gray-700"></i>
+                        </div>
+                        <h4 class="font-black text-dark-blue text-[11px] leading-tight mb-0.5">Video<br>Dokumentasi</h4>
+                        <span class="text-[8px] font-bold text-gray-600">Individu & Kelompok</span>
+                    </div>
+                    <!-- 3 -->
+                    <div class="text-center flex flex-col items-center group">
+                        <div class="w-11 h-11 md:w-12 md:h-12 bg-white rounded-full shadow-sm border border-blue-100 flex items-center justify-center mb-1.5 group-hover:scale-105 transition-transform">
+                            <i class="far fa-newspaper text-[18px] md:text-[20px] text-blue-500"></i>
+                        </div>
+                        <h4 class="font-black text-dark-blue text-[11px] leading-tight mb-0.5">Publikasi<br>Media Massa</h4>
+                        <span class="text-[8px] font-bold text-theme-orange">Individu</span>
+                    </div>
+                    <!-- 4 -->
+                    <div class="text-center flex flex-col items-center group">
+                        <div class="w-11 h-11 md:w-12 md:h-12 bg-white rounded-full shadow-sm border border-blue-100 flex items-center justify-center mb-1.5 group-hover:scale-105 transition-transform gap-1">
+                            <i class="fab fa-youtube text-[15px] text-red-500"></i>
+                            <i class="fab fa-instagram text-[16px] text-pink-600"></i>
+                        </div>
+                        <h4 class="font-black text-dark-blue text-[11px] leading-tight mb-0.5">Publikasi<br>Media Sosial</h4>
+                        <span class="text-[8px] font-bold text-theme-orange">Kelompok</span>
+                    </div>
+                </div>
+
+                <!-- Bottom Row (3 Items) -->
+                <div class="flex justify-center gap-6 md:gap-10 items-start">
+                    <!-- 5 -->
+                    <div class="text-center flex flex-col items-center group w-[80px]">
+                        <div class="w-11 h-11 md:w-12 md:h-12 bg-white rounded-full shadow-sm border border-blue-100 flex items-center justify-center mb-1.5 group-hover:scale-105 transition-transform">
+                            <i class="fas fa-file-alt text-[18px] md:text-[20px] text-blue-500"></i>
+                        </div>
+                        <h4 class="font-black text-dark-blue text-[11px] leading-tight mb-0.5">Artikel<br>Ilmiah</h4>
+                        <span class="text-[8px] font-bold text-theme-orange">Kelompok</span>
+                    </div>
+                    <!-- 6 -->
+                    <div class="text-center flex flex-col items-center group w-[90px]">
+                        <div class="w-11 h-11 md:w-12 md:h-12 bg-white rounded-full shadow-sm border border-blue-100 flex items-center justify-center mb-1.5 group-hover:scale-105 transition-transform relative">
+                            <i class="fas fa-cogs text-[18px] md:text-[20px] text-gray-700"></i>
+                            <i class="fas fa-lightbulb absolute -top-1 -right-1.5 text-yellow-500 text-[12px] drop-shadow-sm"></i>
+                        </div>
+                        <h4 class="font-black text-dark-blue text-[11px] leading-tight mb-0.5">Teknologi Tepat<br>Guna (TTG)</h4>
+                        <span class="text-[8px] font-bold text-theme-orange">Kelompok</span>
+                    </div>
+                    <!-- 7 -->
+                    <div class="text-center flex flex-col items-center group w-[80px]">
+                        <div class="w-11 h-11 md:w-12 md:h-12 bg-white rounded-full shadow-sm border border-blue-100 flex items-center justify-center mb-1.5 group-hover:scale-105 transition-transform">
+                            <i class="fas fa-chart-pie text-[18px] md:text-[20px] text-blue-600"></i>
+                        </div>
+                        <h4 class="font-black text-dark-blue text-[11px] leading-tight mb-0.5">Infografis<br>Kegiatan</h4>
+                        <span class="text-[8px] font-bold text-theme-orange">Kelompok</span>
+                    </div>
+                </div>
+            </div>
+
+        </div> <!-- END CONTENT WRAPPER -->
+
+        <!-- FULL WIDTH FOOTER (Dark Blue & Wave) -->
+        <div class="relative z-20 w-full mt-4">
+            <!-- Wave Top Edge -->
+            <div class="w-full overflow-hidden leading-none relative z-10 -mb-1">
+                <svg viewBox="0 0 1200 120" preserveAspectRatio="none" class="w-full h-[30px] md:h-[50px] block">
+                    <path d="M0,60.4C197.6,7.7,404.3-2.4,600,38.9,782.9,77.5,983.8,95.3,1200,55.1V120H0Z" fill="#1e3a8a"></path>
+                </svg>
+            </div>
+            
+            <!-- Footer Content -->
+            <footer class="bg-[#1e3a8a] text-white px-8 pb-8 pt-4 relative">
+                <!-- Decorative faint watermark if desired -->
+                <i class="fas fa-hands-helping absolute right-10 bottom-10 text-[10rem] text-white opacity-[0.03]"></i>
+
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start relative z-10">
+                    
+                    <!-- Col 1: Informasi Pendaftaran -->
+                    <div class="md:col-span-4">
+                        <h4 class="text-theme-orange font-bold text-[12px] mb-2.5 uppercase flex items-center gap-2">
+                            <i class="fas fa-headset text-[14px]"></i> INFORMASI PENDAFTARAN
+                        </h4>
+                        <ul class="text-[11px] space-y-2 text-blue-100 font-medium">
+                            <li class="flex items-center gap-2.5"><i class="fas fa-globe w-3 text-center"></i> kkn.ub.ac.id | siam.ub.ac.id</li>
+                            <li class="flex items-center gap-2.5"><i class="fas fa-envelope w-3 text-center"></i> kkn@ub.ac.id</li>
+                            <li class="flex items-center gap-2.5"><i class="fab fa-instagram w-3 text-center"></i> @mmdub.official</li>
+                        </ul>
+                    </div>
+
+                    <!-- Col 2: Penyelenggara -->
+                    <div class="md:col-span-4">
+                        <h4 class="text-theme-orange font-bold text-[12px] mb-2.5 uppercase flex items-center gap-2">
+                            <i class="fas fa-building text-[14px]"></i> PENYELENGGARA
+                        </h4>
+                        <p class="text-[11px] text-blue-100 leading-relaxed font-medium">
+                            <strong class="text-white font-bold">Pusat Layanan KKN</strong><br>
+                            Direktorat Riset dan Pengabdian<br>
+                            kepada Masyarakat (DRPM)<br>
+                            Universitas Brawijaya
+                        </p>
+                    </div>
+
+                    <!-- Col 3: QR Box (Diperbesar) -->
+                    <div class="md:col-span-4 flex justify-end">
+                        <div class="flex items-center gap-4 border border-white/20 p-3.5 rounded-2xl bg-white/5 backdrop-blur-sm shadow-md">
+                            <div class="text-right">
+                                <p class="text-[12px] md:text-[13px] font-bold text-white leading-tight mb-2">Scan untuk<br>Panduan Lengkap</p>
+                                <a href="#" class="bg-theme-orange hover:bg-orange-600 transition text-white text-[11px] font-bold px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5 shadow-sm">
+                                    <i class="fas fa-download"></i> Unduh PDF
+                                </a>
+                            </div>
+                            <div class="bg-white p-1.5 rounded-xl shrink-0">
+                                <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://kkn.ub.ac.id/panduan" alt="QR" class="w-[70px] h-[70px] md:w-[80px] md:h-[80px] object-contain">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer Slogan Bottom -->
+                <div class="text-center border-t border-white/20 pt-5 mt-6 relative z-10">
+                    <h2 class="text-[22px] md:text-[26px] font-black italic tracking-wide text-white drop-shadow-sm">
+                        MAHASISWA BERKARYA, <span class="text-theme-orange">DESA BERDAYA.</span>
+                    </h2>
+                </div>
+            </footer>
+        </div>
+
+    </div>
+
+</body>
+</html>
